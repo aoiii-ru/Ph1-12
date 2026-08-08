@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ポートフォリオ</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 min-h-screen">
+    <header class="bg-slate-800 fixed w-full text-center p-8">
+        <h1 class="text-3xl font-bold text-white font-sans">あおいのポートフォリオ</h1>
+        <p class="pt-4 text-sm text-white opacity-60">プログラミング初心者です！</p>
+    </header>
+
+    <main class="pt-52 px-20">
+        <section>
+            <span class="text-2xl font-bold font-sans text-gray-700 py-1 px-2 border-b-2 border-indigo-400">自己紹介</span>
+            <p class="text-gray-600 pt-4 pl-2">こんにちは！POSSEでプログラミングを約3か月間学んでいます。よろしくお願いします！</p>
+        </section>
+
+        <section class="mt-10">
+            <span class="text-2xl font-bold font-sans text-gray-700 py-1 px-2 border-b-2 border-indigo-400">スキル</span>
+            <div class="flex items-center mt-4 gap-4">
+                <span class="bg-indigo-500 text-white rounded-full shadow-md px-4 py-1">HTML</span>
+                <span class="bg-indigo-500 text-white rounded-full shadow-md px-4 py-1">Tailwind CSS</span>
+                <span class="bg-indigo-500 text-white rounded-full shadow-md px-4 py-1">JavaScript</span>
+                <span class="bg-indigo-500 text-white rounded-full shadow-md px-4 py-1">AIの使い方</span>
+            </div>
+        </section>
+
+        <section class="mt-10">
+            <span class="text-2xl font-bold font-sans text-gray-700 py-1 px-2 border-b-2 border-indigo-400">作品紹介</span>
+            <section class="splide pt-4" aria-label="作品スライダー">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide group relative">
+                            <img src="images/スクリーンショット 2026-08-09 020911.png" alt="カフェのメニューページ" class="w-full rounded-lg object-cover group-hover:scale-105 transition-all duration-300">
+                            <p class="absolute inset-0 flex items-center justify-center bg-black/50 text-center text-white text-lg font-bold rounded-lg opacity-0 group-hover:opacity-100 group-hover:scale-105 group-hover:shadow-lg transition-all duration-300">詳細を見る</p>
+                        </li>
+                        <li class="splide__slide group relative">
+                            <img src="images/スクリーンショット 2026-08-09 020938.png" alt="npo法人のウェブサイト"class="w-full rounded-lg object-cover group-hover:scale-105 transition-all duration-300">
+                            <p class="absolute inset-0 flex items-center justify-center bg-black/50 text-center text-white text-lg font-bold rounded-lg opacity-0 group-hover:opacity-100 group-hover:scale-105 group-hover:shadow-lg transition-all duration-300">詳細を見る</p>
+                        </li>
+                        <li class="splide__slide group relative">
+                            <img src="images/スクリーンショット 2026-08-09 020954.png" alt="TODOリスト"class="w-full rounded-lg object-cover group-hover:scale-105 transition-all duration-300">
+                            <p class="absolute inset-0 flex items-center justify-center bg-black/50 text-center text-white text-lg font-bold rounded-lg opacity-0 group-hover:opacity-100 group-hover:scale-105 group-hover:shadow-lg transition-all duration-300">詳細を見る</p>
+                        </li>
+                        <li class="splide__slide group relative">
+                            <img src="images/スクリーンショット 2026-08-09 021007.png" alt="メンバー紹介"class="w-full rounded-lg object-cover group-hover:scale-105 transition-all duration-300">
+                            <p class="absolute inset-0 flex items-center justify-center bg-black/50 text-center text-white text-lg font-bold rounded-lg opacity-0 group-hover:opacity-100 group-hover:scale-105 group-hover:shadow-lg transition-all duration-300">詳細を見る</p>
+                        </li>
+                        <li class="splide__slide group relative">
+                            <img src="images/スクリーンショット 2026-08-09 022223.png" alt="GitHubユーザー情報ツール"class="w-full rounded-lg object-cover group-hover:scale-105 transition-all duration-300">
+                            <p class="absolute inset-0 flex items-center justify-center bg-black/50 text-center text-white text-lg font-bold rounded-lg opacity-0 group-hover:opacity-100 group-hover:scale-105 group-hover:shadow-lg transition-all duration-300">詳細を見る</p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer class="bg-slate-700 text-center w-full py-4 mt-10">
+        <p class="text-white">2026 ©aoi</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+<script>
+    new Splide('.splide', {
+        type: 'loop',      
+        perPage: 2,        
+        gap: '1rem',
+    }).mount();
+</script>
+</html>
